@@ -63,3 +63,11 @@ A web browser. That is all, to use the guide. To follow the roadmap for real, th
 ## Speed
 
 Single file, no external requests, no delays. Opens instantly and works offline.
+
+
+## New specifications v1000.0 (28 Dec 2026)
+- Phone-first responsive, dark terminal professional, left-hand scrolling icon rail, every button works.
+- Honest demo/starter limits stated in-app; local/offline-first and privacy where relevant.
+- How to use: open the main HTML file, use the left rail to jump to top / specifications / limits, follow the in-app steps.
+- Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
+- © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
