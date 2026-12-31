@@ -1,7 +1,7 @@
 # Xgo AI Engineer Roadmap — Become an AI Engineer (2026)
 
 **Version:** v1.3.2
-**Price:** US$19 one-off
+**Price:** A$20/month subscription
 **What it is:** A single-file HTML guide and roadmap app for becoming an AI engineer in 2026. Original guidance, inspired by Code Head's video "A Practical Guide To Becoming An AI Engineer (2026)" — not a copy of its script or text.
 
 **What's new in v1.3.2 (Dec 2026):** Google Gemini (hosted) added to `API.md` and `config.example.json` — the correct `generateContent` API, `gemini-3.8-flash`, base `https://generativelanguage.googleapis.com/v1beta`, with an empty placeholder key only. Gemini 3 update: default model `gemini-3.8-flash`, pro option `gemini-3-pro`. Live use needs the buyer's own `GEMINI_API_KEY` from Google AI Studio. The guide itself still works offline and connects to nothing.
@@ -37,7 +37,7 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 
 Honest limits: this guide does **not** beat Gemini on raw capability,
 model size, or scale. It is a study plan, not a model. Xgo wins
-on being a clear, simple, one-off plan you can follow and tick off.
+on being a clear, simple, subscription plan you can follow and tick off.
 Live Gemini answers cost whatever Google charges under the buyer's
 account, and they need the internet; the guide itself works offline.
 
@@ -48,7 +48,7 @@ A web browser. That is all, to use the guide. To follow the roadmap for real, th
 ## Honest limits
 
 - A study plan and checklist only. **Not a course, not a certificate, and not a job guarantee.** No guide can promise a job — only the buyer's work, portfolio, and the jobs available at the time can do that.
-- **No claim to beat Scrimba, DataCamp, CodeCrafters, AlgoMonster, or any other course platform** on video lessons, scale, or capability. They are far bigger systems. This guide wins on being a clear, simple, one-off plan you can follow and tick off.
+- **No claim to beat Scrimba, DataCamp, CodeCrafters, AlgoMonster, or any other course platform** on video lessons, scale, or capability. They are far bigger systems. This guide wins on being a clear, simple, subscription plan you can follow and tick off.
 - Resource names are mentioned in general terms only (for example, Python's own documentation, scikit-learn's guides, and the documentation of the LLM provider the buyer chooses). No course is endorsed, and there are no affiliate links. Buyers must check any paid resource's price and terms themselves before paying.
 - No API keys, models, accounts, hosting, or support are included. Times are a guide only — steady progress beats rushed progress.
 - The guide explains engines and APIs; it does not run a model or connect to any service. The Local AI Engines product covers choosing a local engine.
@@ -71,3 +71,38 @@ Single file, no external requests, no delays. Opens instantly and works offline.
 - How to use: open the main HTML file, use the left rail to jump to top / specifications / limits, follow the in-app steps.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
+
+## Testing
+
+With Node.js installed, run `node test.js` from this package folder. All checks should pass before any change is merged. Changes are ask-first and pull-request only, and only moelzy merges.
+
+## Add to your phone Home Screen
+
+Open this package's `index.html` in your phone browser, then use **Add to Home Screen** (iPhone Safari: Share button; Android Chrome: browser menu) to keep an Xgo shortcut with the rest of your apps. This is a browser shortcut, not an App Store or Google Play install: it opens the same page, needs the file or hosted page to stay where it is, and does not change the honest demo/starter limits above. It never asks for your password, card details or one-time codes.
+
+
+## Files (21 top-level entries)
+
+`.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `404.html` · `ai-engineer-roadmap.html` · `API.md` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODE_OF_CONDUCT.md` · `CODEOWNERS` · `config.example.json` · `CONTRIBUTING.md` · `GEMINI.md` · `index.html` · `LICENSE` · `PRIVACY.md` · `README.md` · `SECURITY.md` · `SUPPORT.md` · `test.js`
+
+The app/demo files are the starting point; the support, privacy, security, licence, changelog and GitHub permission files explain the honest demo/starter limits and how to get help. Ask first / pull request only / only moelzy merges; never send passwords, card details or one-time codes. Where a subscription is shown, pay only through the official Stripe checkout link in this README (PayPal only once the owner confirms it is live).
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+See `PRIVACY.md` for what stays on your device, the external checkout/link rules, and the honest demo/starter limits (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo AI Engineer Roadmap uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `index.html`. Image: AI-generated realistic picture — not a photograph. Honest limits: Gemini 3 Flash Preview — $0.50/$3.00 per 1M tokens, 1M-token context.
